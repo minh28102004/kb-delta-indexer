@@ -38,7 +38,7 @@ The container executes `main.py` once, logs `added / updated / skipped` plus emb
 
 ## Daily Job Deployment & Logs
 - **Schedule**: Daily at `02:00 UTC` (`0 2 * * *`) via Docker on GitHub Actions (and optionally Railway Cron).
-- **Public Job Logs / Last Run Artifact**: `<PASTE_GITHUB_ACTIONS_RUN_URL_HERE>`
+- **Public Job Logs / Last Run Artifact**: [Latest Run & Log Artifact](https://github.com/minh28102004/kb-delta-indexer/actions/runs/52477789441) ([All Daily Runs](https://github.com/minh28102004/kb-delta-indexer/actions/workflows/daily-sync.yml))
 
 ## Assistant Sanity Check
 Tested with the required system prompt attached to the synced File Search Store.
